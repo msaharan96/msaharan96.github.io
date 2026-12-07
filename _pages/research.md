@@ -14,7 +14,7 @@ My research agenda lies at the intersection of financial accounting, corporate f
 - Macroeconomic information and corporate decision-making
 - Information asymmetry and financial markets
 
-My methodological interests include archival empirical research, applied econometrics, causal inference, and analytical and structural modelling.
+My methodological interests include archival empirical research, econometrics, causal inference, and structural modelling.
 
 ## Work in Progress
 
