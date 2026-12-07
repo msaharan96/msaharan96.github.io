@@ -7,8 +7,6 @@ redirect_from:
   - /about.html
 ---
 
-<img src="/images/profile.png" alt="Mohit Saharan" style="float: right; margin: 0 0 1em 2em; border-radius: 8px; width: 200px;">
-
 I am a doctoral student in Accounting at the [Indian School of Business (ISB)](https://www.isb.edu/programmes/fellow-programmes/fpm/student-profiles/mohit-saharan). My research interests lie at the intersection of financial accounting, corporate finance, information economics, and macroeconomics.
 
 I am particularly interested in how information and institutional structures influence managerial decision-making, corporate behaviour, and firm valuation.
@@ -23,8 +21,7 @@ Financial Accounting · Corporate Finance · Information Economics · Macroecono
 
 ## Work in Progress
 
-**Logistical Capacity Frictions and Trade**  
-with Kashish Arora and Shekhar Tomar
+Arora, K., Saharan, M. and Tomar, S. 'Logistical Capacity Frictions and Trade'. Work in progress.
 
 ## Recent Presentations
 

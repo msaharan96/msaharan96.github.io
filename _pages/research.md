@@ -18,8 +18,9 @@ My methodological interests include archival empirical research, applied econome
 
 ## Work in Progress
 
-**Logistical Capacity Frictions and Trade**  
-Kashish Arora, Mohit Saharan, and Shekhar Tomar
+<ol class="refs">
+<li>Arora, K., <strong>Saharan, M.</strong> and Tomar, S. 'Logistical Capacity Frictions and Trade'. Work in progress.</li>
+</ol>
 
 ## Ongoing Research Areas
 
@@ -29,5 +30,7 @@ Kashish Arora, Mohit Saharan, and Shekhar Tomar
 
 ## Conference Presentations
 
-- International Conference on Trade Wars, Geopolitical Fragmentation and Repercussions for Financial and Monetary Stability, Brunel University of London, London, United Kingdom, "Logistical Capacity Frictions and Trade," November 2026.
-- [20th Annual Conference on Economic Growth and Development](https://www.isid.ac.in/~acegd/acegd2025/), Indian Statistical Institute (ISI), New Delhi, India, "Logistical Capacity Frictions and Trade," December 2025.
+<ul class="refs">
+<li>'Logistical Capacity Frictions and Trade', <em>International Conference on Trade Wars, Geopolitical Fragmentation and Repercussions for Financial and Monetary Stability</em>, Brunel University of London, London, United Kingdom, November 2026.</li>
+<li>'Logistical Capacity Frictions and Trade', <a href="https://www.isid.ac.in/~acegd/acegd2025/"><em>20th Annual Conference on Economic Growth and Development</em></a>, Indian Statistical Institute, New Delhi, India, December 2025.</li>
+</ul>

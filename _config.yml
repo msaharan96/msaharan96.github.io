@@ -8,11 +8,11 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Mohit Saharan / Profile"
+title                    : "Mohit Saharan"
 title_separator          : "-"
 name                     : &name "Mohit Saharan"
 description              : &description "Doctoral Student in Accounting"
-url                      : https://msaharan96.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : https://mohit-saharan.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "msaharan96/msaharan96.github.io"
 
@@ -36,7 +36,6 @@ author:
   impactstory      : # URL
   orcid            : "https://orcid.org/0000-0003-1073-019X"
   semantic         : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=mohit+saharan"
   researchgate     : # URL
   scopus           : # URL
 

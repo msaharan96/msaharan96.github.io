@@ -24,7 +24,7 @@ Methods: archival empirical research, applied econometrics, causal inference, an
 
 Work in Progress
 ======
-* *Logistical Capacity Frictions and Trade.* Kashish Arora, Mohit Saharan, and Shekhar Tomar.
+* Arora, K., Saharan, M. and Tomar, S. 'Logistical Capacity Frictions and Trade'. Work in progress.
 
 Conference Presentations
 ======

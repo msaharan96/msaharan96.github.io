@@ -1,0 +1,108 @@
+/* ==========================================================================
+   Academic styling: restrained, serif, research-focused
+   ========================================================================== */
+
+$ac-ink: #1f2328;
+$ac-muted: #5a6270;
+$ac-accent: #7a1f2b;   // deep maroon
+$ac-rule: #d8dce1;
+
+html { font-size: 17px; }
+
+body {
+  font-family: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  color: $ac-ink;
+  background: #fff;
+  line-height: 1.6;
+}
+
+a { color: $ac-accent; text-decoration: none; }
+a:hover, a:focus { color: darken($ac-accent, 10%); text-decoration: underline; }
+
+/* masthead: quiet, small caps */
+.masthead {
+  background: #fff;
+  border-bottom: 1px solid $ac-rule;
+  box-shadow: none;
+}
+.masthead__inner-wrap { font-family: inherit; }
+.masthead__menu-item a {
+  font-variant: small-caps;
+  letter-spacing: 0.06em;
+  color: $ac-ink;
+  font-size: 1em;
+}
+.masthead__menu-item--lg a { font-weight: 700; font-variant: normal; letter-spacing: 0; font-size: 1.15em; }
+.masthead__menu-item a:hover { color: $ac-accent; text-decoration: none; }
+
+/* page content */
+.page__content { font-size: 1em; }
+.page__title, .archive__item-title { font-family: inherit; font-weight: 700; letter-spacing: -0.01em; }
+.page__content h1, .page__content h2, .page__content h3 { font-family: inherit; }
+.page__content h2 {
+  font-size: 1.15em;
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  margin: 2em 0 0.7em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid $ac-rule;
+  color: $ac-ink;
+}
+.page__content p, .page__content li { text-align: left; }
+.page__content ul { padding-left: 1.2em; }
+
+/* CV page uses setext h1 headings */
+.page__content h1 {
+  font-size: 1.15em;
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  margin: 2em 0 0.7em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid $ac-rule;
+}
+
+/* reference-style lists (Harvard-like hanging indent) */
+ol.refs, ul.refs { list-style: none; padding-left: 0; margin: 0 0 1em; }
+ol.refs li, ul.refs li { padding-left: 2em; text-indent: -2em; margin-bottom: 0.6em; }
+
+/* sidebar: understated */
+.sidebar { font-family: inherit; }
+.author__avatar img { border-radius: 4px; border: 1px solid $ac-rule; padding: 0; }
+.author__name { font-family: inherit; font-size: 1.25em; }
+.author__bio, .author__pronouns { color: $ac-muted; font-style: italic; }
+.author__urls li a { color: $ac-ink; }
+.author__urls li a:hover { color: $ac-accent; text-decoration: none; }
+.btn, .btn--inverse {
+  background: #fff;
+  color: $ac-ink;
+  border: 1px solid $ac-rule;
+  font-family: inherit;
+  box-shadow: none;
+}
+.btn:hover { background: #f6f6f7; color: $ac-accent; }
+
+/* footer */
+.page__footer { font-family: inherit; color: $ac-muted; }
+.page__footer-follow ul li a { color: $ac-muted; }
+
+code, kbd, pre { font-family: Menlo, Consolas, monospace; font-size: 0.88em; }
+
+/* archive layout (CV page) */
+.archive { font-family: inherit; }
+.archive__item-title, .archive .page__title { font-family: inherit; }
+.archive h1, .archive h2 {
+  font-family: inherit;
+  font-size: 1.15em;
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  margin: 2em 0 0.7em;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid $ac-rule;
+  color: $ac-ink;
+}
+.archive .page__title { font-size: 1.9em; font-variant: normal; letter-spacing: -0.01em; border: 0; margin-top: 0; }
+
+/* sidebar links: wrap instead of clipping */
+.author__urls li, .author__urls li a { white-space: normal; }
