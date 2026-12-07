@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# Jekyll build artefacts
+_site/
+.sass-cache/
+.jekyll-cache/
+Gemfile.lock
+
+# Local-only: CV LaTeX source and build files (only files/Mohit_Saharan_CV.pdf is published)
+_cv/
+*.tex
+*.aux
+*.log
+*.out
+
+# Stray nested copy of the site
+msaharan96.github.io/
+
+# Secrets and personal files
+.env
+*.env
+api_keys*
