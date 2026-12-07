@@ -13,6 +13,8 @@ I am particularly interested in how information and institutional structures inf
 
 Prior to joining ISB's doctoral programme in 2024, I worked in academic research and financial market regulation, holding research positions at ISB and IIM Mumbai and working at the Securities and Exchange Board of India (SEBI).
 
+<p><a class="cv-download" href="/files/Mohit_Saharan_CV.pdf" download>Download CV</a></p>
+
 ## Research Interests
 
 Financial Accounting · Corporate Finance · Information Economics · Macroeconomics
