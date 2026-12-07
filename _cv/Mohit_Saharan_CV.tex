@@ -1,131 +1,91 @@
-\documentclass[a4paper,10pt]{article}
-\usepackage[left=1in,right=1in,top=1in,bottom=1in]{geometry}
-\usepackage{enumitem}
-\usepackage{hyperref}
+\documentclass[a4paper,11pt]{article}
+\usepackage[left=1in,right=1in,top=0.9in,bottom=0.9in]{geometry}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{fancyhdr}
 \usepackage{xcolor}
-\usepackage{setspace}
+\usepackage[colorlinks=true,allcolors=blue!45!black]{hyperref}
 
-\pagestyle{empty}
+% Footer: name and page number
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\textit{Mohit Saharan --- Curriculum Vitae}}
+\fancyfoot[R]{\small\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
 
-% Set hyperlink style
-\hypersetup{
-    colorlinks=true,
-    allcolors=blue!50!black,
-}
+% Section heading: small caps with a rule
+\newcommand{\cvsection}[1]{\vspace{1.1em}{\large\textsc{#1}}\par\vspace{-0.45em}\rule{\textwidth}{0.4pt}\par\vspace{0.4em}}
+
+% Entry: dates in a left column, text hangs to the right
+\newlength{\datew}\setlength{\datew}{3.3cm}
+\newcommand{\entry}[2]{\hangindent=\datew\hangafter=1\makebox[\datew][l]{\small #1}#2\par\vspace{0.45em}}
 
 \begin{document}
 
 \begin{center}
-    \textbf{\LARGE MOHIT SAHARAN} \\[2pt]
-    Doctoral Student in Accounting, Indian School of Business
+    {\Huge\textsc{Mohit Saharan}}\\[0.5em]
+    {\large Doctoral Student in Accounting}\\[0.2em]
+    Indian School of Business, Hyderabad, India\\[0.6em]
+    \href{mailto:mohit_saharan_fpm2024@isb.edu}{mohit\_saharan\_fpm2024@isb.edu} \;|\; \href{https://mohit-saharan.com}{mohit-saharan.com}\\
+    \href{https://orcid.org/0000-0003-1073-019X}{ORCID 0000-0003-1073-019X} \;|\; \href{https://www.linkedin.com/in/mohit-saharan/}{LinkedIn} \;|\; \href{https://github.com/msaharan96}{GitHub}
 \end{center}
 
-\begin{center}
-    \noindent \textbf{Website:} \href{https://mohit-saharan.com}{mohit-saharan.com} \vline{} \textbf{LinkedIn:} \href{https://www.linkedin.com/in/mohit-saharan/}{mohit-saharan} \vline{} \textbf{ORCiD:} \href{https://orcid.org/0000-0003-1073-019X}{0000-0003-1073-019X}\\
-    \textbf{Email:} \href{mailto:mohit_saharan_fpm2024@isb.edu}{mohit\_saharan\_fpm2024@isb.edu} \vline{} \textbf{GitHub:} \href{https://github.com/msaharan96}{msaharan96}\\
-\end{center}
+\cvsection{Research Interests}
+Financial accounting and corporate disclosure; information acquisition and managerial belief formation; corporate ownership structures and firm valuation; macroeconomic information and corporate decision-making; information asymmetry and financial markets.
 
-\textbf{\small Research Interests}: Financial accounting and corporate disclosure; information acquisition and managerial belief formation; corporate ownership structures and firm valuation; macroeconomic information and corporate decision-making; information asymmetry and financial markets.\\
-\textbf{\small Methods}: Archival empirical research, applied econometrics, causal inference, analytical and structural modelling.\\
+\smallskip
+\textit{Methods:} archival empirical research, applied econometrics, causal inference, analytical and structural modelling.
 
-\noindent\hrule
+\cvsection{Education}
+\entry{2024 -- present}{\textbf{Indian School of Business}, Hyderabad, India\\
+Fellow Programme in Management (FPM) -- Accounting}
+\entry{2019 -- 2021}{\textbf{Gokhale Institute of Politics and Economics}, Pune, India\\
+M.Sc.\ Financial Economics (GPA 8.45/10)}
+\entry{2015 -- 2018}{\textbf{University of Delhi}, New Delhi, India\\
+B.A.\ (Hons.) Economics}
 
-\section*{Education}
-\textbf{\large Indian School of Business} \hfill Hyderabad, Telangana\\
-\noindent Fellow Programme in Management (FPM) -- Accounting \hfill \emph{Aug' 2024 - Present}\\
+\cvsection{Work in Progress}
+\entry{}{Arora, K., \textbf{Saharan, M.} and Tomar, S. `Logistical Capacity Frictions and Trade'.}
 
-\noindent\textbf{\large Gokhale Institute of Politics and Economics} \hfill Pune, Maharashtra\\
-\noindent M.Sc. Financial Economics \hfill \emph{Jul' 2019 - May 2021} \vspace{-8pt}
-\begin{itemize}[left=0em]
-    \item GPA: 8.45/10 (3.625/4)\vspace{-8pt}
-\end{itemize}
-\textbf{\small Relevant Courses:} Financial Econometrics, Financial Derivatives, Financial Risk Management, Macroeconomics.
+\cvsection{Conference Presentations}
+\entry{November 2026}{International Conference on Trade Wars, Geopolitical Fragmentation and Repercussions for Financial and Monetary Stability, Brunel University of London, United Kingdom. \textit{`Logistical Capacity Frictions and Trade'.}}
+\entry{December 2025}{\href{https://www.isid.ac.in/~acegd/acegd2025/}{20th Annual Conference on Economic Growth and Development}, Indian Statistical Institute, New Delhi, India. \textit{`Logistical Capacity Frictions and Trade'.}}
 
-\noindent\\\textbf{\large University of Delhi} \hfill New Delhi\\
-\noindent B.A. (Hons.) Economics \hfill \emph{Jul' 2015 - May 2018}\\
-\textbf{\small Relevant Courses:} Intermediate Macroeconomics, Public Economics, Money and Financial Markets, International Economics.\\
+\cvsection{Teaching Experience}
+\entry{Sep -- Nov 2026}{\textbf{Teaching Assistant}, Empirical Corporate Finance, FPM Programme, Indian School of Business.\\
+Instructor: Prof.\ Abhishek Bhardwaj}
 
-\noindent\hrule
+\cvsection{Honors and Awards}
+\entry{M.Sc.}{Prof.\ N.V.\ Sovani Prize for the highest marks in Financial Modeling and Engineering, Gokhale Institute of Politics and Economics}
 
-\section*{Work in Progress}
-\begin{itemize}[left=0em]
-    \item Arora, K., \textbf{Saharan, M.} and Tomar, S. `Logistical Capacity Frictions and Trade'. Work in progress.
-\end{itemize}
+\cvsection{Prior Research and Professional Positions}
+\entry{2023 -- 2024}{\textbf{Research Associate}, Indian School of Business, with \href{https://tomarshekhar.com}{Prof.\ Shekhar Tomar}.\\
+International trade and macroeconomics; firm-product-level data on Indian imports and exports (over 250 million observations).}
+\entry{2022 -- 2023}{\textbf{Young Professional}, Department of Economic and Policy Analysis, Securities and Exchange Board of India, Mumbai.\\
+Financial stress indices, capital outflow risk, and credit risk early warning indicators; Securities Market Inclusion Index and Fear-Greed Index.}
+\entry{2021 -- 2022}{\textbf{Research Associate}, Indian Institute of Management Mumbai, with \href{https://iimmumbai.ac.in/faculty/profile/37}{Prof.\ Vijaya Gupta}.\\
+Total factor productivity of Indian manufacturing.}
+\entry{2021 -- 2022}{\textbf{Research Intern}, Copenhagen Business School (remote), with \href{https://www.cbs.dk/en/research/departments-and-centres/department-of-finance/staff/rsfi}{Prof.\ Rama Seth}.\\
+Contributed to the chapter \href{https://research.cbs.dk/en/publications/impact-of-legal-enforcement-of-csr-on-sdgs-3}{`Impact of legal enforcement of CSR on SDGs'}, Elgar Publishing, 2022.}
+\entry{2020 -- 2021}{\textbf{Economic Research Intern}, Data with Saloni (remote).\\
+Applied data analysis, Bayesian methods, randomized controlled trials, and machine learning.}
 
-\noindent\hrule
+\cvsection{Technical Skills}
+\entry{Languages}{Python, R}
+\entry{Statistics}{Stata, WinBUGS}
+\entry{Data}{Bloomberg, Eikon Refinitiv}
+\entry{Other}{LaTeX, Excel}
 
-\section*{Conference Presentations}
-\begin{itemize}[left=0em]
-    \item International Conference on Trade Wars, Geopolitical Fragmentation and Repercussions for Financial and Monetary Stability, Brunel University of London, London, United Kingdom, `Logistical Capacity Frictions and Trade', November 2026.
-    \item \href{https://www.isid.ac.in/~acegd/acegd2025/}{20th Annual Conference on Economic Growth and Development}, Indian Statistical Institute, New Delhi, India, `Logistical Capacity Frictions and Trade', December 2025.
-\end{itemize}
+\cvsection{References}
+\entry{}{\textbf{Prof.\ Shekhar Tomar}, Assistant Professor, Indian School of Business, \href{mailto:shekhar_tomar@isb.edu}{shekhar\_tomar@isb.edu}}
+\entry{}{\textbf{Prof.\ Vijaya Gupta}, Professor, Indian Institute of Management Mumbai, \href{mailto:vijayagupta@iimmumbai.ac.in}{vijayagupta@iimmumbai.ac.in}}
+\entry{}{\textbf{Prof.\ Rama Seth}, Associate Professor of Finance, Copenhagen Business School, \href{mailto:rs.fi@cbs.dk}{rs.fi@cbs.dk}}
+\entry{}{\textbf{Dr.\ Prabhas Rath}, Chief General Manager, Securities and Exchange Board of India, \href{mailto:prabhasr@sebi.giv.in}{prabhasr@sebi.giv.in}}
 
-\noindent\hrule
-
-\section*{Teaching}
-\textbf{\large Indian School of Business} \hfill Hyderabad, Telangana\\
-\noindent Teaching Assistant, Empirical Corporate Finance (FPM), Instructor: Prof. Abhishek Bhardwaj \hfill \emph{Sep' 2026 - Nov' 2026}\\
-
-\noindent\hrule
-
-\section*{Awards and Recognitions}
-\begin{itemize}[left=0em]
-    \item Prof. N.V. Sovani Prize for the highest marks in Financial Modeling and Engineering, M.Sc. Financial Economics, Gokhale Institute of Politics and Economics.
-\end{itemize}
-
-\noindent\hrule
-
-\section*{Prior Experience}
-\textbf{\large Indian School of Business} \hfill Mohali, Punjab\\
-\noindent Research Associate with \emph{\href{https://tomarshekhar.com}{Prof. Shekhar Tomar}} \hfill \emph{Oct' 2023 - Jul' 2024}
-\begin{itemize}[left=0em]
-    \item Conducted macroeconomic research and contributed to projects analyzing international trade.
-    \item Collaborated on research initiatives focusing on the trade war and macroeconomic stability.
-    \item Implemented a differences-in-differences approach using `reghdfe' and `ppmlhdfe' in Stata on a firm-product-level dataset of Indian imports and exports with more than 250 million observations.
-\end{itemize}
-
-\noindent\\\textbf{\large Securities and Exchange Board of India (SEBI)} \hfill Mumbai, Maharashtra\\
-\noindent Young Professional at the Department of Economic and Policy Analysis \hfill \emph{Aug' 2022 - Oct' 2023}
-\begin{itemize}[left=0em]
-    \item Led projects on financial stress indices, capital outflow risks, and credit risk early warning indicators.
-    \item Assisted with Financial Stress Index (FSI) computation and developed the Securities Market Inclusion Index (SMII).
-    \item Built a Fear-Greed Index to gauge market sentiment using seven financial market indicators.
-\end{itemize}
-
-\noindent\\\textbf{\large Indian Institute of Management, Mumbai} \hfill Mumbai, Maharashtra\\
-\noindent Research Associate with \emph{\href{https://iimmumbai.ac.in/faculty/profile/37}{Prof. Vijaya Gupta}} \hfill \emph{Jun' 2021 - Jul' 2022}
-\begin{itemize}[left=0em]
-    \item Estimated Indian manufacturing industry's total factor productivity and its components using a Luenberger-Hicks-Moorsteen productivity indicator and Malmquist productivity index with a panel dataset, with user-defined functions in R and Stata.
-\end{itemize}
-
-\noindent\\\textbf{\large\emph{\href{https://www.cbs.dk/en/research/departments-and-centres/department-of-finance/staff/rsfi}{Prof. Rama Seth}}}, \emph{Copenhagen Business School} \hfill Remote\\
-\noindent Research Intern \hfill \emph{Jan' 2021 - Jan' 2022}
-\begin{itemize}[left=0em]
-    \item Conducted literature reviews, data analysis, and modeling in economics.
-    \item Contributed to the published chapter ``\href{https://research.cbs.dk/en/publications/impact-of-legal-enforcement-of-csr-on-sdgs-3}{Impact of legal enforcement of CSR on SDGs}'', Elgar Publishing, 2022.
-\end{itemize}
-
-\noindent\\\textbf{\large Data with Saloni} \hfill Remote\\
-\noindent Economic Research Intern \hfill \emph{Nov' 2020 - May 2021}
-\begin{itemize}[left=0em]
-    \item Hands-on data handling, regression, and machine learning using Python, R, and Stata.
-    \item Projects on Bayesian methods, sentiment analysis, randomized controlled trials, and predictive evaluation of tree-based algorithms, support vector classifiers, neural networks, and Ridge-Lasso regressions.
-\end{itemize}
-
-\noindent\hrule
-
-\section*{Software Skills}
-\textbf{Programming Languages} \hfill Python, R \\
-\textbf{Statistical Tools} \hfill Stata, WinBUGS \\
-\textbf{Databases} \hfill Bloomberg, Eikon Refinitiv \\
-\textbf{Other Tools} \hfill Excel, LaTeX\\
-
-\hrule
-
-\section*{References}
-\textbf{Prof. \href{mailto:vijayagupta@iimmumbai.ac.in}{Vijaya Gupta}} (Professor) \hfill Indian Institute of Management, Mumbai\\
-\textbf{Prof. \href{mailto:rs.fi@cbs.dk}{Rama Seth}} (Associate Professor of Finance) \hfill Copenhagen Business School \\
-\textbf{Prof. \href{mailto:shekhar_tomar@isb.edu}{Shekhar Tomar}} (Assistant Professor) \hfill Indian School of Business \\
-\textbf{Dr. \href{mailto:prabhasr@sebi.giv.in}{Prabhas Rath}} (Chief General Manager) \hfill Securities and Exchange Board of India\\
+\vfill
+\begin{flushright}\footnotesize\textit{Last updated: December 2026}\end{flushright}
 
 \end{document}
