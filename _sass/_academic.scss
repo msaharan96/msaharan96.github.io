@@ -106,3 +106,19 @@ code, kbd, pre { font-family: Menlo, Consolas, monospace; font-size: 0.88em; }
 
 /* sidebar links: wrap instead of clipping */
 .author__urls li, .author__urls li a { white-space: normal; }
+
+/* CV page: embedded PDF */
+.cv-actions { margin: 0 0 1em; }
+.cv-updated { margin-left: 0.8em; color: $ac-muted; font-size: 0.85em; }
+.cv-viewer { width: 100%; height: 85vh; min-height: 600px; border: 1px solid $ac-rule; }
+.page__content a.cv-download {
+  display: inline-block;
+  padding: 0.45em 1em;
+  border: 1px solid $ac-accent;
+  border-radius: 3px;
+  background: #fff;
+  color: $ac-accent;
+  font-size: 0.9em;
+  text-decoration: none;
+}
+.page__content a.cv-download:hover { background: $ac-accent; color: #fff; text-decoration: none; }
