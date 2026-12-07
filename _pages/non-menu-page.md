@@ -1,4 +1,6 @@
 ---
+# Hidden template page: delete the next line to publish.
+published: false
 permalink: /non-menu-page/
 title: "Page not in menu"
 author_profile: true

@@ -1,4 +1,6 @@
 ---
+# Hidden template page: delete the next line to publish.
+published: false
 layout: archive
 title: "Sitemap"
 permalink: /sitemap/

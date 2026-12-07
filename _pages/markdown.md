@@ -1,4 +1,6 @@
 ---
+# Hidden template page: delete the next line to publish.
+published: false
 permalink: /markdown/
 title: "Markdown"
 author_profile: true

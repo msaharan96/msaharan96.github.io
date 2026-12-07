@@ -1,4 +1,6 @@
 ---
+# Hidden template page: delete the next line to publish.
+published: false
 title: "Archive Layout with Content"
 layout: archive
 permalink: /archive-layout-with-content/

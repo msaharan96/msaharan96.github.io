@@ -157,6 +157,11 @@ include:
   - files
 exclude:
   - msaharan96.github.io
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - CONTRIBUTING.md
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

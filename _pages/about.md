@@ -13,8 +13,6 @@ I am particularly interested in how information and institutional structures inf
 
 Prior to joining ISB's doctoral programme in 2024, I worked in academic research and financial market regulation, holding research positions at ISB and IIM Mumbai and working at the Securities and Exchange Board of India (SEBI).
 
-I hold a Master's degree in Financial Economics from the Gokhale Institute of Politics and Economics and a Bachelor's degree in Economics.
-
 ## Research Interests
 
 Financial Accounting · Corporate Finance · Information Economics · Macroeconomics
