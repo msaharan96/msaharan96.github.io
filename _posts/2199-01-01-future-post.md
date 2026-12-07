@@ -1,4 +1,6 @@
 ---
+# Hidden until Substack posts are added: delete the next line to publish.
+published: false
 title: 'Future Blog Post'
 date: 2199-01-01
 permalink: /posts/2012/08/blog-post-4/
