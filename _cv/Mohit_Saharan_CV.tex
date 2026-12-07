@@ -1,10 +1,11 @@
 \documentclass[a4paper,11pt]{article}
 \usepackage[left=1in,right=1in,top=0.9in,bottom=0.9in]{geometry}
-\usepackage{lmodern}
+\usepackage{tgpagella}
 \usepackage[T1]{fontenc}
 \usepackage{microtype}
 \usepackage{fancyhdr}
 \usepackage{xcolor}
+\usepackage{needspace}
 \usepackage[colorlinks=true,allcolors=blue!45!black]{hyperref}
 
 % Footer: name and page number
@@ -17,7 +18,7 @@
 \setlength{\parskip}{0pt}
 
 % Section heading: small caps with a rule
-\newcommand{\cvsection}[1]{\vspace{1.1em}{\large\textsc{#1}}\par\vspace{-0.45em}\rule{\textwidth}{0.4pt}\par\vspace{0.4em}}
+\newcommand{\cvsection}[1]{\Needspace{6\baselineskip}\vspace{1.1em}{\large\textsc{#1}}\par\vspace{-0.45em}\rule{\textwidth}{0.4pt}\par\vspace{0.4em}}
 
 % Entry: dates in a left column, text hangs to the right
 \newlength{\datew}\setlength{\datew}{3.3cm}
@@ -80,10 +81,14 @@ Applied data analysis, Bayesian methods, randomized controlled trials, and machi
 \entry{Other}{LaTeX, Excel}
 
 \cvsection{References}
-\entry{}{\textbf{Prof.\ Shekhar Tomar}, Assistant Professor, Indian School of Business, \href{mailto:shekhar_tomar@isb.edu}{shekhar\_tomar@isb.edu}}
-\entry{}{\textbf{Prof.\ Vijaya Gupta}, Professor, Indian Institute of Management Mumbai, \href{mailto:vijayagupta@iimmumbai.ac.in}{vijayagupta@iimmumbai.ac.in}}
-\entry{}{\textbf{Prof.\ Rama Seth}, Associate Professor of Finance, Copenhagen Business School, \href{mailto:rs.fi@cbs.dk}{rs.fi@cbs.dk}}
-\entry{}{\textbf{Dr.\ Prabhas Rath}, Chief General Manager, Securities and Exchange Board of India, \href{mailto:prabhasr@sebi.giv.in}{prabhasr@sebi.giv.in}}
+\entry{}{\textbf{Prof.\ Shekhar Tomar}, Assistant Professor, Indian School of Business,\\
+\href{mailto:shekhar_tomar@isb.edu}{shekhar\_tomar@isb.edu}}
+\entry{}{\textbf{Prof.\ Vijaya Gupta}, Professor, Indian Institute of Management Mumbai,\\
+\href{mailto:vijayagupta@iimmumbai.ac.in}{vijayagupta@iimmumbai.ac.in}}
+\entry{}{\textbf{Prof.\ Rama Seth}, Associate Professor of Finance, Copenhagen Business School,\\
+\href{mailto:rs.fi@cbs.dk}{rs.fi@cbs.dk}}
+\entry{}{\textbf{Dr.\ Prabhas Rath}, Chief General Manager, Securities and Exchange Board of India,\\
+\href{mailto:prabhasr@sebi.giv.in}{prabhasr@sebi.giv.in}}
 
 \vfill
 \begin{flushright}\footnotesize\textit{Last updated: December 2026}\end{flushright}
