@@ -16,10 +16,10 @@ My research agenda lies at the intersection of financial accounting, corporate f
 
 My methodological interests include archival empirical research, econometrics, causal inference, and structural modelling.
 
-## Work in Progress
+## Works in Progress
 
 <ol class="refs">
-<li>Arora, K., <strong>Saharan, M.</strong> and Tomar, S. 'Logistical Capacity Frictions and Trade'. Work in progress.</li>
+<li>Logistical Capacity Frictions and Trade <em>(with Kashish Arora and Shekhar Tomar)</em></li>
 </ol>
 
 ## Ongoing Research Areas
@@ -28,14 +28,16 @@ My methodological interests include archival empirical research, econometrics, c
 - Holding company structures and firm valuation
 - Macroeconomic information acquisition and corporate decision-making
 
-## Conference Presentations
+## Presentations
 
 <ul class="refs">
 <li><a href="https://leedsbrunel.sciencesconf.org"><em>International Conference on Trade Wars, Geopolitical Fragmentation and Repercussions for Financial and Monetary Stability</em></a>, Brunel University of London, London, United Kingdom, November 2026.</li>
 <li><a href="https://www.isid.ac.in/~acegd/acegd2025/"><em>20th Annual Conference on Economic Growth and Development</em></a>, Indian Statistical Institute, New Delhi, India, December 2025.</li>
 </ul>
 
-## Conferences Attended
+## Professional Activities
+
+### Conferences Attended
 
 <ul class="refs">
 <li><a href="https://www.isb.edu/events/5th-international-research-conference-on-insolvency-and-bankruptcy"><em>5th International Research Conference on Insolvency and Bankruptcy</em></a>, Indian School of Business, Hyderabad, India, July 2026.</li>

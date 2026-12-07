@@ -4,8 +4,9 @@ title: "Teaching"
 author_profile: true
 ---
 
-## Teaching Assistant
+## Teaching Experience
 
-**Empirical Corporate Finance**, Indian School of Business  
+**Indian School of Business**  
+Teaching Assistant: Empirical Corporate Finance  
 Fellow Programme in Management (FPM) · Instructor: Prof. Abhishek Bhardwaj  
 September 2026 – November 2026

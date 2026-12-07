@@ -19,11 +19,11 @@ Prior to joining ISB's doctoral programme in 2024, I worked in academic research
 
 Financial Accounting · Corporate Finance · Information Economics · Macroeconomics
 
-## Work in Progress
+## Works in Progress
 
-Arora, K., Saharan, M. and Tomar, S. 'Logistical Capacity Frictions and Trade'. Work in progress.
+Logistical Capacity Frictions and Trade *(with Kashish Arora and Shekhar Tomar)*
 
-## Recent Presentations
+## Presentations
 
 - November 2026 — [International Conference on Trade Wars, Geopolitical Fragmentation and Repercussions for Financial and Monetary Stability](https://leedsbrunel.sciencesconf.org), Brunel University of London
 - December 2025 — [20th Annual Conference on Economic Growth and Development](https://www.isid.ac.in/~acegd/acegd2025/), Indian Statistical Institute, New Delhi

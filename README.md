@@ -7,14 +7,14 @@ Source for [mohit-saharan.com](https://mohit-saharan.com), the personal research
 | Path | Content |
 |---|---|
 | `_pages/about.md` | Home page |
-| `_pages/research.md` | Research interests, work in progress, conference presentations |
+| `_pages/research.md` | Research interests, works in progress, presentations, professional activities |
 | `_pages/teaching.md` | Teaching |
 | `_pages/cv.md` | CV page (embeds the PDF) |
 | `_pages/contact.md` | Contact details and profile links |
 | `files/Mohit_Saharan_CV.pdf` | The CV shown on the site (the only CV file published) |
 | `_data/navigation.yml` | Header menu |
 | `_config.yml` | Site title, author profile and sidebar links, build settings |
-| `_sass/_academic.scss` | Site styling (serif, small-caps headings, reference-style lists) |
+| `_sass/_academic.scss` | Site styling (serif, ruled bold headings, reference-style lists) |
 | `CNAME` | Custom domain |
 
 ## Hidden content
