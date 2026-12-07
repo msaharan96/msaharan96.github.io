@@ -40,6 +40,6 @@ My methodological interests include archival empirical research, econometrics, c
 <ul class="refs">
 <li><a href="https://www.isb.edu/events/5th-international-research-conference-on-insolvency-and-bankruptcy"><em>5th International Research Conference on Insolvency and Bankruptcy</em></a>, Indian School of Business, Hyderabad, India, July 2026.</li>
 <li><a href="https://www.nber.org/conferences/household-finance-across-lifecycle-fall-2025"><em>NBER Household Finance across the Lifecycle, Fall 2025</em></a>, Indian School of Business, Hyderabad, India, December 2025.</li>
-<li><a href="https://www.isb.edu/events/rast-2025-conference"><em>RAST 2025 Conference</em></a>, Indian School of Business, Hyderabad, India, December 2025.</li>
+<li><a href="https://www.isb.edu/events/rast-2025-conference"><em>Review of Accounting Studies (RAST) 2025 Conference</em></a>, Indian School of Business, Hyderabad, India, December 2025.</li>
 <li><a href="https://www.isb.edu/events/4th-international-research-conference-on-insolvency-and-bankruptcy"><em>4th International Research Conference on Insolvency and Bankruptcy</em></a>, Indian School of Business, Hyderabad, India, September 2025.</li>
 </ul>
